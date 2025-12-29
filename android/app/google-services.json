@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "385079028108",
+    "project_id": "cotiza-app-4e88c",
+    "storage_bucket": "cotiza-app-4e88c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385079028108:android:198cd310a06803e2048ea9",
+        "android_client_info": {
+          "package_name": "com.example.cotiza_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEBUOSBDo1x2mZ-q2gHUXoZgNMqHECcCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
